@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 .vscode/
+AGENTS.md
+docs/PROGRESS.md
